@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Human Verification Locker</title>
+  <style>
+    :root{
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --accent: #0f6cff;
+      --muted: #6b7280;
+      --radius: 12px;
+      --shadow: 0 6px 18px rgba(15, 20, 40, 0.08);
+      font-family: Inter, "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      background: linear-gradient(180deg, #eef2ff 0%, var(--bg) 100%);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+      color:#0b1220;
+    }
+
+    .locker {
+      width:100%;
+      max-width:520px;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:28px;
+      text-align:center;
+    }
+
+    .logo-wrap{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      margin-bottom:14px;
+    }
+
+    .logo {
+      width:84px;
+      height:84px;
+      border-radius:14px;
+      background:linear-gradient(135deg,#ffffff,#f3f7ff);
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+      box-shadow: 0 4px 12px rgba(15,20,40,0.06);
+    }
+
+    .logo img{
+      max-width:100%;
+      max-height:100%;
+      object-fit:contain;
+      display:block;
+    }
+
+    h1 {
+      margin:6px 0 8px;
+      font-size:20px;
+      background: linear-gradient(90deg, #0b63ff 0%, #5b8bff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align:center;
+    }
+
+    .designation {
+      color:var(--muted);
+      font-size:14px;
+      margin-bottom:18px;
+      padding:0 8px;
+    }
+
+    .offers {
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      align-items:stretch;
+    }
+
+    .offer {
+      display:inline-flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:12px 14px;
+      border-radius:10px;
+      border:1px solid rgba(15,20,40,0.06);
+      background:linear-gradient(180deg, #ffffff, #fbfdff);
+      text-decoration:none;
+      color:#0b1220;
+      font-weight:600;
+      box-shadow: 0 2px 6px rgba(12, 18, 40, 0.03);
+      transition:transform .12s ease, box-shadow .12s ease;
+    }
+
+    .offer:hover{
+      transform:translateY(-3px);
+      box-shadow:0 8px 22px rgba(11,18,40,0.08);
+    }
+
+    .offer .badge {
+      min-width:36px;
+      height:36px;
+      border-radius:9px;
+      background:linear-gradient(90deg,#eef8ff,#eef2ff);
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      color:var(--accent);
+    }
+
+    .offer .label {
+      text-align:left;
+      font-size:14px;
+      color:#071129;
+    }
+
+    .cta {
+      padding:8px 12px;
+      border-radius:8px;
+      background:var(--accent);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      font-size:13px;
+    }
+
+    /* Spinner animation */
+    .spinner {
+      border: 3px solid #dbeafe;
+      border-top: 3px solid var(--accent);
+      border-radius: 50%;
+      width: 14px;
+      height: 14px;
+      animation: spin 1s linear infinite;
+      display:inline-block;
+      margin-left:8px;
+      vertical-align:middle;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .small-note{
+      margin-top:18px;
+      font-size:13px;
+      color:var(--muted);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      font-weight:500;
+    }
+
+    @media (max-width:420px){
+      .locker{padding:18px}
+      .logo{width:68px;height:68px}
+      h1{font-size:18px}
+    }
+  </style>
+</head>
+<body>
+  <main class="locker">
+    <div class="logo-wrap">
+      <div class="logo">
+        <img src="https://i.imgur.com/Dzb7E0y.png" alt="Site logo" />
+      </div>
+    </div>
+
+    <h1>Human Verification Required</h1>
+
+    <p class="designation">
+      You need to complete one offer below for human verification due to suspicious detection.
+    </p>
+
+    <div class="offers">
+      <a class="offer" href="https://smrturl.co/0ec52c5" target="_blank">
+        <div class="badge">1</div>
+        <div class="label">Complete A Simple Survey — Quick verification</div>
+        <span class="cta">Open</span>
+      </a>
+      <a class="offer" href="https://www.af9m8trk.com/E4K11MW9/9PC123FX" target="_blank">
+        <div class="badge">2</div>
+        <div class="label">Get Free CashApp $1,000 — Quick verification</div>
+        <span class="cta">Open</span>
+      </a>
+      <a class="offer" href="https://nx2bs.com/c?o=384&a=25324" target="_blank">
+        <div class="badge">3</div>
+        <div class="label">Credit Score Report Card $1 Trial— Quick verification</div>
+        <span class="cta">Open</span>
+      </a>
+    </div>
+
+    <!-- Updated section with waiting animation -->
+    <div class="small-note">
+      Waiting for verification
+      <span class="spinner"></span>
+    </div>
+  </main>
+</body>
+</html>
